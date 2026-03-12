@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TestGazprom-media.Tests/TestGazprom-media.Tests.csproj" />
+  <Project Path="TestGazprom-media.csproj" />
+</Solution>
